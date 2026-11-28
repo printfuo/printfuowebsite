@@ -69,12 +69,12 @@ document.querySelectorAll('.whatsapp-link').forEach(link => {
 
 // PRINTFUO HERO GALLERY
 // Add images by adding objects to PRINTFUO_GALLERY below. Put image files in
-// assets/gallery/ and use their relative paths. The gallery supports swipe,
+// Assets/gallery/ and use their relative paths. The gallery supports swipe,
 // previous/next buttons, dot navigation and keyboard-friendly buttons.
 const PRINTFUO_GALLERY = [
-  { src: 'assets/gallery/first.png', alt: 'Sample event flyer design', category: '01 / CREATIVE PRINTS', title: 'Make your moment.' },
-  { src: 'assets/gallery/second.png', alt: 'Sample business branding design', category: '02 / BRANDING', title: 'Make your brand stand out.' },
-  { src: 'assets/gallery/third.png', alt: 'Sample book publishing design', category: '03 / PUBLISHING', title: 'From idea to finished book.' }
+  { src: 'Assets/gallery/first.png', alt: 'Sample event flyer design', category: '01 / CREATIVE PRINTS', title: 'Make your moment.' },
+  { src: 'Assets/gallery/second.png', alt: 'Sample business branding design', category: '02 / BRANDING', title: 'Make your brand stand out.' },
+  { src: 'Assets/gallery/third.png', alt: 'Sample book publishing design', category: '03 / PUBLISHING', title: 'From idea to finished book.' }
 ];
 
 (() => {
@@ -172,7 +172,7 @@ const PRINTFUO_GALLERY = [
   });
 
   function showSlide(index) {
-    current = (index + PRINTFUO_GALLERY.length) % PRINTFUO_GALLERY.length;
+    current = (index + PRINTFUO_.length) % PRINTFUO_.length;
     track.style.transform = `translateX(-${current * 100}%)`;
     dots.forEach((dot, i) => {
       dot.classList.toggle('active', i === current);
