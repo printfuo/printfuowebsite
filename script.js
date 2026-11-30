@@ -69,7 +69,7 @@ document.querySelectorAll('.whatsapp-link').forEach(link => {
 
 // PRINTFUO HERO GALLERY
 // Add images by adding objects to PRINTFUO_GALLERY below. Put image files in
-// Assets/gallery/ and use their relative paths. The gallery supports swipe,
+// assets/gallery/ and use their relative paths. The gallery supports swipe,
 // previous/next buttons, dot navigation and keyboard-friendly buttons.
 const PRINTFUO_GALLERY = [
   { src: 'Assets/gallery/first.png', alt: 'Sample event flyer design', category: '01 / CREATIVE PRINTS', title: 'Make your moment.' },
@@ -172,9 +172,7 @@ const PRINTFUO_GALLERY = [
   });
 
   function showSlide(index) {
-    current = (index +
-    PRINTFUO_GALLERY.length %
-               PRINTFUO_GALLERY.length;
+    current = (index + PRINTFUO_GALLERY.length) % PRINTFUO_GALLERY.length;
     track.style.transform = `translateX(-${current * 100}%)`;
     dots.forEach((dot, i) => {
       dot.classList.toggle('active', i === current);
@@ -206,8 +204,6 @@ const PRINTFUO_GALLERY = [
     if (e.target.closest('.gallery-expand')) return;
     if (e.pointerType === 'mouse') pointerStart = e.clientX;
   });
-
-  
   frame.addEventListener('pointerup', e => {
     if (pointerStart === null) return;
     const distance = e.clientX - pointerStart;
