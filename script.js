@@ -172,7 +172,9 @@ const PRINTFUO_GALLERY = [
   });
 
   function showSlide(index) {
-    current = (index + PRINTFUO_.length) % PRINTFUO_.length;
+    current = (index +
+    PRINTFUO_GALLERY.length %
+               PRINTFUO_GALLERY.length;
     track.style.transform = `translateX(-${current * 100}%)`;
     dots.forEach((dot, i) => {
       dot.classList.toggle('active', i === current);
