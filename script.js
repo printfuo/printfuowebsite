@@ -207,18 +207,7 @@ const PRINTFUO_GALLERY = [
     if (e.pointerType === 'mouse') pointerStart = e.clientX;
   });
 
-  document.queryselector('.gallery-prev)?.a
-                         ddEventListener('click', () =>
-                           showSlide(current -1));
-  document.querySelector('.gallery-next'0/.a
-                         ddEventListener('click', () =>
-    showSlide(current + 1));
-  dots.forEach((dot, 1) =>
-               dot.addEventListener('click', () =>
-    showSlide(i))));
-  setInterval(() => (
-    showSlide(current + 1);
-}, 15000);
+  
   frame.addEventListener('pointerup', e => {
     if (pointerStart === null) return;
     const distance = e.clientX - pointerStart;
